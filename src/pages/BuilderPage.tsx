@@ -5,7 +5,7 @@ import { analyzeResume } from '@/lib/ats';
 import { generateResumePdf, pdfFileName } from '@/lib/pdf';
 import ResumePreview from '@/components/ResumePreview';
 import AtsPanel from '@/components/AtsPanel';
-import { Sparkles, Download, ClipboardCheck, AlertTriangle, X, CheckCircle2, Loader2, FileText } from 'lucide-react';
+import { Sparkles, Download, ClipboardCheck, AlertTriangle, X, CheckCircle2, Loader2 } from 'lucide-react';
 
 const STEPS = ['Personal', 'Experience', 'Education', 'Skills', 'Projects', 'Credentials', 'Review'];
 
@@ -152,7 +152,7 @@ export default function BuilderPage() {
       <header className="sticky top-0 z-30 border-b border-ink-100 bg-white/90 backdrop-blur">
         <div className="mx-auto flex max-w-[1600px] items-center justify-between gap-4 px-4 py-3 sm:px-6">
           <div className="flex items-center gap-2.5 min-w-0">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-ink-900 text-white"><FileText size={16} /></span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-ink-900 text-white font-serif font-bold">F</span>
             <div className="min-w-0">
               <p className="truncate text-sm font-bold text-ink-900">FAANG Resume Creator</p>
               <p className="truncate text-[11px] text-ink-400">Saved automatically in this browser</p>

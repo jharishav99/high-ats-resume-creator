@@ -84,7 +84,7 @@ export default function App() {
       <header className="sticky top-0 z-30 border-b border-ink-100 bg-white/80 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-ink-900 text-white font-serif font-bold">R</span>
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-ink-900 text-white font-serif font-bold">F</span>
             <span className="text-sm font-bold text-ink-900">FAANG Resume Creator</span>
           </div>
           <button
